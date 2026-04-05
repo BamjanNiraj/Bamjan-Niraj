@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Online Business Card</title>
+    <!-- Connects your CSS wardrobe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Card Container -->
+    <div class="business-card">
+        <img src="https://placeholder.com" alt="Profile Picture" class="profile-img">
+        
+        <!-- ID Selector for unique identification [Week 5 Lab] -->
+        <h1 id="profile-name">Bamjan Niraj</h1>
+        <p class="title">Web Developer (E-Track)</p>
+        <hr>
+        
+        <!-- Class Selector for grouped items [Week 5 Lab] -->
+        <div class="card-info">
+            <p>📧 niraj06@stu.ac.kr</p>
+            <p>🌐 <a href="https://github.com" target="_blank">My GitHub</a></p>
+        </div>
+    </div>
+</body>
+</html>
